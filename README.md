@@ -9,7 +9,7 @@ Flappy Bird feito do zero com HTML, CSS e JavaScript puro — sem frameworks, se
 ## 🎥 Vídeo
 
 📺 **Assista como foi feito:**
-[Em breve]()
+[Clique aqui para ver o vídeo](https://youtu.be/qYfOHkuxEVo)
 
 ---
 
