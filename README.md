@@ -16,7 +16,7 @@ Flappy Bird feito do zero com HTML, CSS e JavaScript puro — sem frameworks, se
 ## 🕹️ Jogar Online
 
 🌐 **Jogue agora no seu navegador:**
-[Em breve]()
+[Clique aqui para jogar](https://vitormenoli.github.io/Flappy-Bird/)
 
 ---
 
